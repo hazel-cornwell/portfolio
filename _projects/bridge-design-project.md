@@ -34,7 +34,19 @@ image: /assets/images/truss-calculations.png
 <img width="413" height="379" alt="Truss Calculations" src="https://github.com/user-attachments/assets/755abf73-9ce4-4441-852a-8e5b03e344d2" />
 
 Design Choice 1 Conclusions:
-It reasons that trusses with greater loads will need to have greater cross-sections, adding to the weight of the design. To balance a design with lighter loads and a design with fewer supports (in order to create the lightest possible final product), I choose 
+It reasons that trusses with greater loads will need to have greater cross-sections, adding to the weight of the design. To balance a design with lighter loads and a design with fewer supports (in order to create the lightest possible final product), I choose truss 2, with 5 triangular sections, and a height of 3 meters, because it experiences the lowest maximum compressive force, and uses less material than the 7-triangle design.
+
+Design Choice 2 Conclusions:
+
+Next comes deciding what material to make the bridge out of. I based this decision on two sources:
+1. What is most commonly used in real structures
+2. Material properties
+
+Both of these choices led me to the conclusion that steel, specifically cold-rolled steel is an excellent candidate. Based on my research, it is easy to source, and has incredibly high ultimate and yield strengths. One downside is that it is also very dense, however, it is not as dense as some other options and, because of its strength, we will be able to choose a smaller cross-section to balance its density.
+
+image: /assets/images/material strengths.png
+
+resource 1: https://www.engineeringcivil.com/materials-used-in-bridge-construction.html
 
 Reflection:
 If given more time to explore this project, I would want to look into mixing beam cross-sections. Because the loading mode and value is different for different beams, I could further maximize the design (by minimizing cost/weight) through choosing the lightest possible cross-sections for each individual member.
