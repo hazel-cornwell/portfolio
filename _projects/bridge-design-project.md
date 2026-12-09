@@ -29,6 +29,8 @@ As I approach this problem, I have separated the design choices I can make into 
 	Design Choice 2: Material\
 	Design Choice 3: Beam Cross-Section
 
+image: /assets/images/truss-calculations.png
+
 <img width="413" height="379" alt="Truss Calculations" src="https://github.com/user-attachments/assets/755abf73-9ce4-4441-852a-8e5b03e344d2" />
 
 Design Choice 1 Conclusions:
