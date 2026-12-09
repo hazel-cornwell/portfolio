@@ -37,7 +37,8 @@ Requirements:
 	i. Symmetrical about the centerline of the bridge
 
 Parameter table:
-<img width="1372" height="976" alt="image" src="https://github.com/user-attachments/assets/d16c478b-bc35-49e3-8c79-0fa143b2a5c2" />
+<img width="1303" height="387" alt="image" src="https://github.com/user-attachments/assets/f8f08519-dd27-4766-8937-1ddb2f3fc851" />
+
 	
 From these requirements, assume that each truss (one on each side of the bridge) supports 1/2 of the load. 
 We will calculate the loads on one side of the bridge, and so design for a truss under 15kN total load.
