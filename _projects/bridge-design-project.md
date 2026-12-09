@@ -29,20 +29,10 @@ As I approach this problem, I have separated the design choices I can make into 
 	Design Choice 2: Material\
 	Design Choice 3: Beam Cross-Section
 
+<img width="413" height="379" alt="Truss Calculations" src="https://github.com/user-attachments/assets/755abf73-9ce4-4441-852a-8e5b03e344d2" />
 
-assets/images/truss-calculations.png
-![Calculations for loads in each member of 3 candidate designs]
-
-
-```python
-import numpy as np
-import matplotlib.pyplot as plt
-
-x = np.linspace(0, 10, 500)
-plt.plot(x, np.sin(x), label="sin(x)")
-plt.plot(x, np.cos(x), label="cos(x)")
-plt.legend()
-```
+Design Choice 1 Conclusions:
+It reasons that trusses with greater loads will need to have greater cross-sections, adding to the weight of the design. To balance a design with lighter loads and a design with fewer supports (in order to create the lightest possible final product), I choose 
 
 Reflection:
 If given more time to explore this project, I would want to look into mixing beam cross-sections. Because the loading mode and value is different for different beams, I could further maximize the design (by minimizing cost/weight) through choosing the lightest possible cross-sections for each individual member.
