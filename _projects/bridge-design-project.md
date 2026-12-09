@@ -6,8 +6,8 @@ technologies:
   - MATLAB
   - Python
 featured: false   # change to true to always show this project on your home page
-image: /assets/images/function-graph.png
-imagealt: Line plot titled "Analysis of Standard Functions" showing sin(x), cos(x) and 0.1*tan(x) for x from 0 to 10
+image: /assets/images/warren truss.jpg
+imagealt: A warren truss in the wild
 ---
 
 > 📄 **Example page.** Replace all of it with your own project. The Latin text below is
@@ -30,7 +30,11 @@ Design Freedoms:
 As I approach this problem, I have separated the design choices I can make into three sections:
 	Design Choice 1: Truss Configuration
 	Design Choice 2: Material
-  Design Choice 3: Beam Cross-Section
+	Design Choice 3: Beam Cross-Section
+
+
+![Calculations for loads in each member of 3 candidate designs](assets/images/Truss Calculations.png)
+
 
 ```python
 import numpy as np
