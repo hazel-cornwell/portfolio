@@ -32,7 +32,7 @@ As I approach this problem, I have separated the design choices I can make into 
 Design Choice 1 Analysis + Conclusions:
 
 Requirements:
-	i. Rigid
+	i. Rigid (for pedestrian traffic)
 	i. Constructed from straight members connected by idealized pin joints.
 	i. Symmetrical about the centerline of the bridge
 
