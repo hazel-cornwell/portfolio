@@ -31,12 +31,10 @@ As I approach this problem, I have separated the design choices I can make into 
 
 Design Choice 1 Analysis + Conclusions:
 
-	1) Configuration
-		a. Design set-up, decisions, and assumptions
-		b. Requirements:
-			i. Rigid
-			i. Constructed from straight members connected by idealized pin joints.
-			i. Symmetrical about the centerline of the bridge
+Requirements:
+	i. Rigid
+	i. Constructed from straight members connected by idealized pin joints.
+	i. Symmetrical about the centerline of the bridge
 
 Parameter table:
 <img width="1372" height="976" alt="image" src="https://github.com/user-attachments/assets/d16c478b-bc35-49e3-8c79-0fa143b2a5c2" />
