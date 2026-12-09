@@ -16,18 +16,18 @@ Scenario description:\
 	• Design a foot bridge which spans 12m and has a height between 2 and 3m\
 	• The bridge must support a uniformly distributed pedestrian load equivalent to a 30 kN total vertical load\
 	• The loading must be transferred symmetrically to the two longitudinal trusses.\
-	• Include the self-weight of the truss members in your final design verification.\
+	• Include the self-weight of the truss members in your final design verification.
   
 Design Freedoms:\
 	• Proposing a suitable truss configuration.\
 	• Selecting appropriate material, cross-sectional geometry and dimensions of each member.\
 	• Verifying that the structure meets the required factor of safety.\
-	• Minimizing the total weight of the structure while satisfying all design requirements\
+	• Minimizing the total weight of the structure while satisfying all design requirements
 
-As I approach this problem, I have separated the design choices I can make into three sections:
->	Design Choice 1: Truss Configuration
->	Design Choice 2: Material
->	Design Choice 3: Beam Cross-Section
+As I approach this problem, I have separated the design choices I can make into three sections:\
+	Design Choice 1: Truss Configuration\
+	Design Choice 2: Material\
+	Design Choice 3: Beam Cross-Section
 
 
 assets/images/truss-calculations.png
