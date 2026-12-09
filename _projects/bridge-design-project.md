@@ -15,18 +15,34 @@ imagealt: Line plot titled "Analysis of Standard Functions" showing sin(x), cos(
 
 As part of a class project, I have been asked to design a truss bridge which can support a given load approximation of foot traffic and meet certain span, height, and safety constraints. Furthermore, I have been given the freedom to choose the proper material and beam to meet the required specifications.
 
-This is how I solved the problem:
+Scenario description:
+	• Design a foot bridge which spans 12m and has a height between 2 and 3m
+  • The bridge must support a uniformly distributed pedestrian load equivalent to a 30 kN total vertical load
+	• The loading must be transferred symmetrically to the two longitudinal trusses.
+	• Include the self-weight of the truss members in your final design verification.
+  
+Design Freedoms:
+	• Proposing a suitable truss configuration.
+	• Selecting appropriate material, cross-sectional geometry and dimensions of each member.
+	• Verifying that the structure meets the required factor of safety.
+	• Minimizing the total weight of the structure while satisfying all design requirements
+
+As I approach this problem, I have separated the design choices I can make into three sections:
+	Design Choice 1: Truss Configuration
+	Design Choice 2: Material
+  Design Choice 3: Beam Cross-Section
 
 ```python
 import numpy as np
 import matplotlib.pyplot as plt
 
-x = np.linspace(0, 10, 500)
-plt.plot(x, np.sin(x), label="sin(x)")
-plt.plot(x, np.cos(x), label="cos(x)")
-plt.legend()
+>x = np.linspace(0, 10, 500)
+>plt.plot(x, np.sin(x), label="sin(x)")
+>plt.plot(x, np.cos(x), label="cos(x)")
+>plt.legend()
 ```
 
-More post text here.
+Reflection:
+If given more time to explore this project, I would want to look into mixing beam cross-sections. Because the loading mode and value is different for different beams, I could further maximize the design (by minimizing cost/weight) through choosing the lightest possible cross-sections for each individual member.
 
 
