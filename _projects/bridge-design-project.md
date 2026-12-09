@@ -44,7 +44,7 @@ Next comes deciding what material to make the bridge out of. I based this decisi
 
 Both of these choices led me to the conclusion that steel, specifically cold-rolled steel is an excellent candidate. Based on my research, it is easy to source, and has incredibly high ultimate and yield strengths. One downside is that it is also very dense, however, it is not as dense as some other options and, because of its strength, we will be able to choose a smaller cross-section to balance its density.
 
-image: /assets/images/material strengths.png
+image: /assets/images/material-strengths.png
 
 resource 1: https://www.engineeringcivil.com/materials-used-in-bridge-construction.html
 
