@@ -13,9 +13,9 @@ imagealt: A warren truss in the wild
 As part of a class project, I have been asked to design a truss bridge which can support a given load approximation of foot traffic and meet certain span, height, and safety constraints. Furthermore, I have been given the freedom to choose the proper material and beam to meet the required specifications.
 
 Scenario description:
->	• Design a foot bridge which spans 12m and has a height between 2 and 3m
-> 	• The bridge must support a uniformly distributed pedestrian load equivalent to a 30 kN total vertical load
->	• The loading must be transferred symmetrically to the two longitudinal trusses.>
+	• Design a foot bridge which spans 12m and has a height between 2 and 3m\
+  • The bridge must support a uniformly distributed pedestrian load equivalent to a 30 kN total vertical load\
+	• The loading must be transferred symmetrically to the two longitudinal trusses.\
 >	• Include the self-weight of the truss members in your final design verification.
   
 Design Freedoms:
