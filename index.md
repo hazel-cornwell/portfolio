@@ -5,6 +5,4 @@ title: Home
 
 ## About me
 
-[A sentence or two about what you study and what you like working on.] [One more
-sentence about what you are looking for: an internship, a research group, a team
-to build things with.]
+[I am a sophomore at Cornell studying Biomedical Engineering, and part of Cornell Engineering World Health project team developing accessible medical devices with nonprofits and startups.] [I am interested in breaking into the biotech industry in an engineering role.]
