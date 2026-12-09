@@ -10,14 +10,11 @@ image: /assets/images/warren truss.jpg
 imagealt: A warren truss in the wild
 ---
 
-> 📄 **Example page.** Replace all of it with your own project. The Latin text below is
-> filler, here to show what a finished page looks like.
-
 As part of a class project, I have been asked to design a truss bridge which can support a given load approximation of foot traffic and meet certain span, height, and safety constraints. Furthermore, I have been given the freedom to choose the proper material and beam to meet the required specifications.
 
 Scenario description:
 	• Design a foot bridge which spans 12m and has a height between 2 and 3m
-  • The bridge must support a uniformly distributed pedestrian load equivalent to a 30 kN total vertical load
+ 	• The bridge must support a uniformly distributed pedestrian load equivalent to a 30 kN total vertical load
 	• The loading must be transferred symmetrically to the two longitudinal trusses.
 	• Include the self-weight of the truss members in your final design verification.
   
@@ -33,17 +30,18 @@ As I approach this problem, I have separated the design choices I can make into 
 	Design Choice 3: Beam Cross-Section
 
 
-![Calculations for loads in each member of 3 candidate designs](assets/images/Truss Calculations.png)
+assets/images/truss-calculations.png
+![Calculations for loads in each member of 3 candidate designs]
 
 
 ```python
 import numpy as np
 import matplotlib.pyplot as plt
 
->x = np.linspace(0, 10, 500)
->plt.plot(x, np.sin(x), label="sin(x)")
->plt.plot(x, np.cos(x), label="cos(x)")
->plt.legend()
+x = np.linspace(0, 10, 500)
+plt.plot(x, np.sin(x), label="sin(x)")
+plt.plot(x, np.cos(x), label="cos(x)")
+plt.legend()
 ```
 
 Reflection:
