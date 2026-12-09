@@ -37,20 +37,18 @@ Design Choice 1 Analysis + Conclusions:
 			i. Rigid
 			i. Constructed from straight members connected by idealized pin joints.
 			i. Symmetrical about the centerline of the bridge
+
+Parameter table:
+<img width="1372" height="976" alt="image" src="https://github.com/user-attachments/assets/d16c478b-bc35-49e3-8c79-0fa143b2a5c2" />
 	
 From these requirements, assume that each truss (one on each side of the bridge) supports 1/2 of the load. 
 We will calculate the loads on one side of the bridge, and so design for a truss under 15kN total load.
 Spread across a 12 m span, the distributed load is 1.25 kN/m.
 	
 Inspiration for this design is a Warren Truss for the following reasons:
-	1. Material economy. 
-		a. One of the goals for this design is to be lightweight, and minimize the material used, which is one of the strengths of a Warren Truss
-		b. In my comparisons, this is one criteria where it surpasses other common designs, such as the Pratt Truss, which requires more material
-	2. Efficient load distribution
-		a.  The repeating triangle pattern effectively distributes both compression and tension forces across its members
+	1. Material economy: One of the goals for this design is to be lightweight, and minimize the material used, which is one of the strengths of a Warren Truss. In my comparisons, this is one criteria where it surpasses other common designs, such as the Pratt Truss, which requires more material
+	2. Efficient load distribution: The repeating triangle pattern effectively distributes both compression and tension forces across its members
 		
-<img width="1372" height="976" alt="image" src="https://github.com/user-attachments/assets/d16c478b-bc35-49e3-8c79-0fa143b2a5c2" />
-
 But what should the Warren Truss look like?
 
 <img width="413" height="379" alt="Truss Calculations" src="https://github.com/user-attachments/assets/755abf73-9ce4-4441-852a-8e5b03e344d2" />
