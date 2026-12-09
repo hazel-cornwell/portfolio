@@ -29,8 +29,6 @@ As I approach this problem, I have separated the design choices I can make into 
 	Design Choice 2: Material\
 	Design Choice 3: Beam Cross-Section
 
-image: /assets/images/truss-calculations.png
-
 <img width="413" height="379" alt="Truss Calculations" src="https://github.com/user-attachments/assets/755abf73-9ce4-4441-852a-8e5b03e344d2" />
 
 Design Choice 1 Conclusions:
@@ -44,7 +42,8 @@ Next comes deciding what material to make the bridge out of. I based this decisi
 
 Both of these choices led me to the conclusion that steel, specifically cold-rolled steel is an excellent candidate. Based on my research, it is easy to source, and has incredibly high ultimate and yield strengths. One downside is that it is also very dense, however, it is not as dense as some other options and, because of its strength, we will be able to choose a smaller cross-section to balance its density.
 
-image: /assets/images/material-strengths.png
+<img width="296" height="356" alt="material strengths" src="https://github.com/user-attachments/assets/15b4b70c-57f5-4dd0-a06c-ce8f3109fd9b" />
+
 
 resource 1: https://www.engineeringcivil.com/materials-used-in-bridge-construction.html
 
