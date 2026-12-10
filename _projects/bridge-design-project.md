@@ -29,7 +29,7 @@ As I approach this problem, I have separated the design choices I can make into 
 	Design Choice 2: Material\
 	Design Choice 3: Beam Cross-Section
 
-Design Choice 1 Analysis + Conclusions:
+**Design Choice 1 Analysis + Conclusions:**
 
 Requirements:
 	i. Rigid (for pedestrian traffic)
@@ -54,7 +54,12 @@ But what should the Warren Truss look like?
 
 It reasons that trusses with greater loads will need to have greater cross-sections, adding to the weight of the design. To balance a design with lighter loads and a design with fewer supports (in order to create the lightest possible final product), I choose truss 2, with 5 triangular sections, and a height of 3 meters, because it experiences the lowest maximum compressive force, and uses less material than the 7-triangle design.
 
-Design Choice 2 Analysis + Conclusions:
+Comparison of material needed for each design:
+
+<img width="257" height="155" alt="Screenshot 2026-12-10 180023" src="https://github.com/user-attachments/assets/59622d59-2458-4eae-b869-40f898335783" />
+
+
+**Design Choice 2 Analysis + Conclusions:**
 
 Next comes deciding what material to make the bridge out of. I based this decision on two sources:
 1. What is most commonly used in real structures
@@ -74,7 +79,6 @@ I began my decision by first looking through the cross-sections which were given
 
 <img width="254" height="41" alt="Screenshot 2026-12-10 175202" src="https://github.com/user-attachments/assets/e0c28c31-8c2d-4b04-9685-c7147bef878b" />
 
-
 I began by looking through I-beams, as they're the shape which we've worked with most throughout this class. However, researching bridge design showed me that, while I-beams can very effectively resist bending stress, axial stress is my main concern for this bridge, which led me to look at other designs. If given more time, I might return to the I-beam as an option for the bottom chord of the bridge, which might be most prone to bending. Through research of different cross-section options, I cam to the conclusion that a box-beam, which is often favored in bridges, could be a strong contender for this project (information found on https://civiltutorials.com/beam-cross-section-types/#google_vignette). I compared it to two cross-sections which I found in the textbook appendices.
 
 <img width="574" height="689" alt="Screenshot 2026-12-09 at 12-30-10 Cornell Store Statics and Mechanics of Materials" src="https://github.com/user-attachments/assets/6d41066e-fa28-4554-8cd0-cc6084f761f4" />
@@ -82,7 +86,6 @@ I began by looking through I-beams, as they're the shape which we've worked with
 <img width="540" height="<img width="621" height="685" alt="Screenshot 2026-12-10 at 17-35-37 Cornell Store Statics and Mechanics of Materials" src="https://github.com/user-attachments/assets/46cdad20-4800-4f51-af98-da1d083ff2c6" />
 
 <img width="613" height="691" alt="Screenshot 2026-12-10 at 17-34-54 Cornell Store Statics and Mechanics of Materials" src="https://github.com/user-attachments/assets/87bf94ed-6985-40f2-a2bd-ead52f00d9d0" />
-683" alt="Screenshot 2026-12-10 at 17-33-33 Cornell Store Statics and Mechanics of Materials" src="https://github.com/user-attachments/assets/c6018ef8-5dc1-4e24-879e-242098e0fc4a" />
 
 <img width="634" height="682" alt="Screenshot 2026-12-10 at 17-36-08 Cornell Store Statics and Mechanics of Materials" src="https://github.com/user-attachments/assets/a4ed35fb-8344-4f42-9bb2-f8f4d1a9a227" />
 
