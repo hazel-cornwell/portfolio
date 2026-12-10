@@ -68,11 +68,25 @@ resource 1: https://www.engineeringcivil.com/materials-used-in-bridge-constructi
 
 Design Choice 3 Analysis + Conclusion:
 
-The cross-section which I have chosen for this design is W310 x 39. 
+The cross-section which I have chosen for this design is ______. 
 
-I began my decision by 
+I began my decision by first looking through the cross-sections which were given in the textbook. Using the equation for stress below, I sought to find a cross-section which could bear the maximum load (6.667kN) while still remaining well under allowable stress. 
+
+<img width="254" height="41" alt="Screenshot 2026-12-10 175202" src="https://github.com/user-attachments/assets/e0c28c31-8c2d-4b04-9685-c7147bef878b" />
+
+
+I began by looking through I-beams, as they're the shape which we've worked with most throughout this class. However, researching bridge design showed me that, while I-beams can very effectively resist bending stress, axial stress is my main concern for this bridge, which led me to look at other designs. If given more time, I might return to the I-beam as an option for the bottom chord of the bridge, which might be most prone to bending. Through research of different cross-section options, I cam to the conclusion that a box-beam, which is often favored in bridges, could be a strong contender for this project (information found on https://civiltutorials.com/beam-cross-section-types/#google_vignette). I compared it to two cross-sections which I found in the textbook appendices.
 
 <img width="574" height="689" alt="Screenshot 2026-12-09 at 12-30-10 Cornell Store Statics and Mechanics of Materials" src="https://github.com/user-attachments/assets/6d41066e-fa28-4554-8cd0-cc6084f761f4" />
+
+<img width="540" height="<img width="621" height="685" alt="Screenshot 2026-12-10 at 17-35-37 Cornell Store Statics and Mechanics of Materials" src="https://github.com/user-attachments/assets/46cdad20-4800-4f51-af98-da1d083ff2c6" />
+
+<img width="613" height="691" alt="Screenshot 2026-12-10 at 17-34-54 Cornell Store Statics and Mechanics of Materials" src="https://github.com/user-attachments/assets/87bf94ed-6985-40f2-a2bd-ead52f00d9d0" />
+683" alt="Screenshot 2026-12-10 at 17-33-33 Cornell Store Statics and Mechanics of Materials" src="https://github.com/user-attachments/assets/c6018ef8-5dc1-4e24-879e-242098e0fc4a" />
+
+<img width="634" height="682" alt="Screenshot 2026-12-10 at 17-36-08 Cornell Store Statics and Mechanics of Materials" src="https://github.com/user-attachments/assets/a4ed35fb-8344-4f42-9bb2-f8f4d1a9a227" />
+
+
 
 
 Reflection:
