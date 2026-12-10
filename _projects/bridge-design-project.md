@@ -40,8 +40,7 @@ Parameter table:
 <img width="1303" height="387" alt="image" src="https://github.com/user-attachments/assets/f8f08519-dd27-4766-8937-1ddb2f3fc851" />
 
 	
-From these requirements, assume that each truss (one on each side of the bridge) supports 1/2 of the load. 
-We will calculate the loads on one side of the bridge, and so design for a truss under 15kN total load.
+From these requirements, assume that each truss (one on each side of the bridge) supports 1/2 of the load. We will calculate the loads on one side of the bridge, and so design for a truss under 15kN total load.
 Spread across a 12 m span, the distributed load is 1.25 kN/m.
 	
 Inspiration for this design is a Warren Truss for the following reasons:
@@ -83,14 +82,22 @@ I began by looking through I-beams, as they're the shape which we've worked with
 
 <img width="574" height="689" alt="Screenshot 2026-12-09 at 12-30-10 Cornell Store Statics and Mechanics of Materials" src="https://github.com/user-attachments/assets/6d41066e-fa28-4554-8cd0-cc6084f761f4" />
 
-<img width="540" height="<img width="621" height="685" alt="Screenshot 2026-12-10 at 17-35-37 Cornell Store Statics and Mechanics of Materials" src="https://github.com/user-attachments/assets/46cdad20-4800-4f51-af98-da1d083ff2c6" />
+<img width="621" height="685" alt="Screenshot 2026-12-10 at 17-35-37 Cornell Store Statics and Mechanics of Materials" src="https://github.com/user-attachments/assets/46cdad20-4800-4f51-af98-da1d083ff2c6" />
 
 <img width="613" height="691" alt="Screenshot 2026-12-10 at 17-34-54 Cornell Store Statics and Mechanics of Materials" src="https://github.com/user-attachments/assets/87bf94ed-6985-40f2-a2bd-ead52f00d9d0" />
 
 <img width="634" height="682" alt="Screenshot 2026-12-10 at 17-36-08 Cornell Store Statics and Mechanics of Materials" src="https://github.com/user-attachments/assets/a4ed35fb-8344-4f42-9bb2-f8f4d1a9a227" />
 
+From this information, I found three strong candidates:
+1. L76x76x6.4
+2. C130x10.4
+3. HSS50x50x3
 
+To compare them, I performed an analysis of their yield strength and buckling load:
 
+<img width="380" height="312" alt="Screenshot 2026-12-10 183143" src="https://github.com/user-attachments/assets/9c6611c4-c08f-43c7-85e5-fac1da112dff" />
+
+All three had similar safety factors against yield. However, the box beam is much less dense than the other options, at 4.43 kg/m^2 as opposed to the 5.25 for the channel, or 7.3 for the L-equal. The box beam became the clear choice for cross-section, finalizing the last aspect of the bridge I sought to test!
 
 Reflection:
 If given more time to explore this project, I would want to look into mixing beam cross-sections. Because the loading mode and value is different for different beams, I could further maximize the design (by minimizing cost/weight) through choosing the lightest possible cross-sections for each individual member.
