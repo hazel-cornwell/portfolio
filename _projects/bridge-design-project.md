@@ -64,15 +64,14 @@ Next comes deciding what material to make the bridge out of. I based this decisi
 1. What is most commonly used in real structures
 2. Material properties
 
-Both of these choices led me to the conclusion that steel, specifically cold-rolled steel is an excellent candidate. Based on my research, it is easy to source, and has incredibly high ultimate and yield strengths. One downside is that it is also very dense, however, it is not as dense as some other options and, because of its strength, we will be able to choose a smaller cross-section to balance its density.
+Both of these choices led me to the conclusion that steel, specifically structural steel is an excellent candidate. Based on my research, it is easy to source, and has incredibly high ultimate and yield strengths (https://www.engineeringcivil.com/materials-used-in-bridge-construction.html). One downside is that it is also very dense, meaning that the overall design will be heavier than if another material were to be used. However, it is not as dense as some other options and, because of its strength, we will be able to choose a smaller cross-section to balance its density.
 
 <img width="296" height="356" alt="material strengths" src="https://github.com/user-attachments/assets/15b4b70c-57f5-4dd0-a06c-ce8f3109fd9b" />
 
-resource 1: https://www.engineeringcivil.com/materials-used-in-bridge-construction.html
 
-Design Choice 3 Analysis + Conclusion:
+**Design Choice 3 Analysis + Conclusion:**
 
-The cross-section which I have chosen for this design is ______. 
+The cross-section which I have chosen for this design is a box-beam, HSS50x50x3. 
 
 I began my decision by first looking through the cross-sections which were given in the textbook. Using the equation for stress below, I sought to find a cross-section which could bear the maximum load (6.667kN) while still remaining well under allowable stress. 
 
@@ -98,6 +97,9 @@ To compare them, I performed an analysis of their yield strength and buckling lo
 <img width="380" height="312" alt="Screenshot 2026-12-10 183143" src="https://github.com/user-attachments/assets/9c6611c4-c08f-43c7-85e5-fac1da112dff" />
 
 All three had similar safety factors against yield. However, the box beam is much less dense than the other options, at 4.43 kg/m^2 as opposed to the 5.25 for the channel, or 7.3 for the L-equal. The box beam became the clear choice for cross-section, finalizing the last aspect of the bridge I sought to test!
+
+Final Design Verification:
+
 
 Reflection:
 If given more time to explore this project, I would want to look into mixing beam cross-sections. Because the loading mode and value is different for different beams, I could further maximize the design (by minimizing cost/weight) through choosing the lightest possible cross-sections for each individual member.
