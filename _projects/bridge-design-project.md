@@ -99,6 +99,7 @@ To compare them, I performed an analysis of their yield strength and buckling lo
 All three had similar safety factors against yield. However, the box beam is much less dense than the other options, at 4.43 kg/m^2 as opposed to the 5.25 for the channel, or 7.3 for the L-equal. The box beam became the clear choice for cross-section, finalizing the last aspect of the bridge I sought to test!
 
 Final Design Verification:
+
 <img width="288" height="305" alt="verification" src="https://github.com/user-attachments/assets/5132c523-b19c-49f2-96c2-e71fde6e95bd" />
 
 Reflection:
